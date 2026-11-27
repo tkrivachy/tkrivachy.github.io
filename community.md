@@ -29,7 +29,7 @@ In March 2026, Crossref updated their reference matching algo in order to accomo
 
 ### Security vulnerability
 
-In 2024, I discovered and reported a critical security vulnerability in the cryptocurrency exchange Kraken, which put the funds of users at risk.
+In 2024, I exploited a technical vulnerability to siphon funds from one account to another on the cryptocurrency exchange Kraken. I analyzed and reported the critical security vulnerability.
 
 <br>
 
