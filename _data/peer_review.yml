@@ -2,6 +2,9 @@
   reviews: 
     - {year: '2025', count: 2}
     - {year: '2023', count: 2}
+- journal: 'Physical Review Letters'
+  reviews:
+    - {year: '2026', count: 1}
 - journal: 'Physical Review A'
   reviews:
     - {year: '2026', count: 1}
