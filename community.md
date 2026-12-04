@@ -61,8 +61,22 @@ In 2024, I exploited a technical vulnerability to siphon funds from one account 
 
 ## Peer review
 
-In general, I aim at reviewing at least as many articles as I published. In the spirit of transparency (and due to the lack of a commonly used peer review tracking system), I am tracking my peer reviews here.
+In general, I aim at reviewing at least as many articles as I published. In the spirit of transparency (and due to the lack of a commonly used peer review tracking system), I am tracking my review activity here.
 
-{% for journal in site.data.peer_review %}
+### Journals
+
+{% for journal in site.data.peer_review.journals %}
 - {{ journal.journal }}: {% for review in journal.reviews %}{{ review.year }}{% if review.count > 1 %} (×{{ review.count }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+{% endfor %}
+
+### Conferences and Workshops
+
+{% for conf in site.data.peer_review.conferences %}
+- {{ conf.name }} - {{ conf.role }} ({{ conf.year }})
+{% endfor %}
+
+### Grants
+
+{% for grant in site.data.peer_review.grants %}
+- {{ grant.name }} - {{ grant.role }} ({{ grant.year }})
 {% endfor %}
