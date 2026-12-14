@@ -25,6 +25,7 @@ journals:
 conferences:
   - {name: 'QIP Conf.', role: 'Reviewer', year: '2026'}
   - {name: 'TQC Conf.', role: 'Reviewer', year: '2026'}
+  - {name: 'Hungarian Student’s Scientific Research Conference (TDK)', role: 'Reviewer', year: '2020'}
 
 grants:
   - {name: 'NSERC Discovery Grant', role: 'External Reviewer', year: '2026'}
